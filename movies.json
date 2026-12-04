@@ -1,0 +1,649 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Tangled",
+      "description": "The magically long-haired Rapunzel has spent her entire life in a tower, but now that a runaway thief has stumbled upon her, she is about to discover the world for the first time.",
+      "poster": "https://nora112008.github.io/velvetReel_data/images/tangled_poster.webp",
+      "releaseDate": "2010-11-24",
+      "rating": 8.7,
+      "category": "Fantasy",
+      "section": "trending",
+      "trailerId": "2f516ZLyC6U",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Salma_99",
+          "comment": "Best Disney cartoon ever! The floating lanterns scene is pure magic.",
+          "rating": 5,
+          "date": "2026-05-10"
+        },
+        {
+          "author": "Mariam_K",
+          "comment": "Flynn Rider and Rapunzel have the cutest chemistry!",
+          "rating": 5,
+          "date": "2026-06-14"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Inside Out 2",
+      "description": "Teenager Riley's mind headquarters is undergoing a sudden demolition to make room for something entirely unexpected: new Emotions like Anxiety, Envy, and Embarrassment!",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2024-06-11",
+      "rating": 8.9,
+      "category": "Comedy",
+      "section": "trending",
+      "trailerId": "LEjhY15eCx0",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Nour_H",
+          "comment": "Anxiety character is so relatable and funny! Loved every minute.",
+          "rating": 5,
+          "date": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Wish",
+      "description": "Asha, a sharp-witted idealist, makes a wish so powerful that it is answered by a cosmic force—a little ball of boundless energy called Star.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2023-11-22",
+      "rating": 7.8,
+      "category": "Musical",
+      "section": "trending",
+      "trailerId": "oyRxxpD3yNw",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Lina_M",
+          "comment": "The songs are stuck in my head and Star is adorable.",
+          "rating": 4,
+          "date": "2026-04-18"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Raya and the Last Dragon",
+      "description": "Long ago, in the fantasy world of Kumandra, humans and dragons lived together in harmony. Now, a lone warrior must track down the legendary last dragon.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2021-03-03",
+      "rating": 8.4,
+      "category": "Adventure",
+      "section": "trending",
+      "trailerId": "1VIZ89FEjYI",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Hana_T",
+          "comment": "Stunning animation and Sisu the dragon is hilarious!",
+          "rating": 5,
+          "date": "2026-08-05"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Frozen II",
+      "description": "Elsa, Anna, Kristoff and Olaf head far into the forest to learn the truth about an ancient mystery of their kingdom.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2019-11-20",
+      "rating": 8.5,
+      "category": "Musical",
+      "section": "trending",
+      "trailerId": "bwzLiQZDw2I",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Farah_A",
+          "comment": "Into the Unknown gives me chills every single time.",
+          "rating": 5,
+          "date": "2026-03-22"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Turning Red",
+      "description": "Thirteen-year-old Mei is experiencing the awkwardness of being a teenager with a twist – when she gets too excited, she transforms into a giant red panda.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2022-03-10",
+      "rating": 8.0,
+      "category": "Comedy",
+      "section": "trending",
+      "trailerId": "XdKzUbAiswE",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Aya_S",
+          "comment": "The giant fluffy red panda is the cutest thing ever.",
+          "rating": 5,
+          "date": "2026-06-11"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Moana 2",
+      "description": "After receiving an unexpected call from her wayfinding ancestors, Moana journeys alongside Maui and a new crew to the far seas of Oceania.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2024-11-27",
+      "rating": 8.3,
+      "category": "Adventure",
+      "section": "trending",
+      "trailerId": "hDZ7y8RP5HE",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Mona_R",
+          "comment": "Amazing ocean adventure and great new songs.",
+          "rating": 4,
+          "date": "2026-09-02"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Encanto",
+      "description": "The tale of an extraordinary family, the Madrigals, who live hidden in the mountains of Colombia in a magical house where every child has been blessed with a unique gift.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2021-10-13",
+      "rating": 8.6,
+      "category": "Musical",
+      "section": "popular",
+      "trailerId": "CaimKeDcudo",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Yasmine_S",
+          "comment": "Colorful, heartwarming, and amazing soundtrack.",
+          "rating": 5,
+          "date": "2026-05-30"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Elemental",
+      "description": "In a city where fire, water, land and air residents live together, a fiery young woman and a go-with-the-flow guy discover something elemental.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2023-06-14",
+      "rating": 8.3,
+      "category": "Romance",
+      "section": "popular",
+      "trailerId": "hXzcyx9V0xw",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Dina_R",
+          "comment": "Such a sweet romantic cartoon with gorgeous visual effects.",
+          "rating": 5,
+          "date": "2026-09-12"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Luca",
+      "description": "Luca and his best friend Alberto experience an unforgettable summer on the Italian Riviera, while hiding a big secret: they are sea monsters from another world.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2021-06-17",
+      "rating": 8.4,
+      "category": "Comedy",
+      "section": "popular",
+      "trailerId": "mYfJxlgR2jw",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Heba_N",
+          "comment": "Silenzio Bruno! Summer vibes and pure friendship.",
+          "rating": 5,
+          "date": "2026-07-20"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Ratatouille",
+      "description": "Remy, a resident of Paris, appreciates good food and has quite a sophisticated palate. He would love to become a chef so he can create and enjoy culinary masterpieces.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2007-06-28",
+      "rating": 8.8,
+      "category": "Comedy",
+      "section": "popular",
+      "trailerId": "NgsQ8mVkN8w",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Sara_M",
+          "comment": "Anyone can cook! Classic Pixar perfection.",
+          "rating": 5,
+          "date": "2026-04-12"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Frozen",
+      "description": "Young princess Anna of Arendelle dreams about finding true love at her sister Elsa's coronation. Fate takes her on a dangerous journey in an attempt to end the eternal winter.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2013-11-20",
+      "rating": 8.2,
+      "category": "Musical",
+      "section": "popular",
+      "trailerId": "TbQm5doF_Uc",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Reem_A",
+          "comment": "Let It Go will forever be iconic.",
+          "rating": 5,
+          "date": "2026-03-15"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Toy Story 4",
+      "description": "Woody has always been confident about his place in the world and that his priority is taking care of his kid, whether that's Andy or Bonnie.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2019-06-19",
+      "rating": 8.1,
+      "category": "Adventure",
+      "section": "popular",
+      "trailerId": "wmiIUN-7qhE",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Menna_T",
+          "comment": "Forky is hilarious and the ending is so touching.",
+          "rating": 4,
+          "date": "2026-08-18"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Finding Nemo",
+      "description": "Nemo, an adventurous young clownfish, is unexpectedly taken from his Great Barrier Reef home to a dentist's office aquarium.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2003-05-30",
+      "rating": 8.6,
+      "category": "Adventure",
+      "section": "popular",
+      "trailerId": "wZdpNglLbt8",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Noha_K",
+          "comment": "Just keep swimming! Dory steals every scene.",
+          "rating": 5,
+          "date": "2026-05-05"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Moana",
+      "description": "In Ancient Polynesia, when a terrible curse incurred by the Demigod Maui reaches Moana's island, she answers the Ocean's call to seek out the Demigod to set things right.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2016-10-13",
+      "rating": 8.8,
+      "category": "Adventure",
+      "section": "top_rated",
+      "trailerId": "LKFuXETZUsI",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Nada_W",
+          "comment": "Empowering story and unforgettable ocean visuals.",
+          "rating": 5,
+          "date": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Coco",
+      "description": "Despite his family's baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2017-10-27",
+      "rating": 9.1,
+      "category": "Fantasy",
+      "section": "top_rated",
+      "trailerId": "Rvr68u6k5sI",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Rana_E",
+          "comment": "I cried happy tears at the end! A true masterpiece.",
+          "rating": 5,
+          "date": "2026-04-03"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Zootopia",
+      "description": "Determined to prove herself, Officer Judy Hopps, the first bunny on Zootopia's police force, jumps at the chance to crack her first case.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2016-02-11",
+      "rating": 8.7,
+      "category": "Comedy",
+      "section": "top_rated",
+      "trailerId": "jWM0ct-OLsM",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Malak_O",
+          "comment": "Judy and Nick are the best duo! Smart and super entertaining.",
+          "rating": 5,
+          "date": "2026-06-25"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Monsters, Inc.",
+      "description": "Lovable Sulley and his wisecracking sidekick Mike Wazowski are the top scare team at Monsters, Inc., the scream-processing factory in Monstropolis.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2001-11-01",
+      "rating": 8.8,
+      "category": "Comedy",
+      "section": "top_rated",
+      "trailerId": "cvOQeozL4S0",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Jana_M",
+          "comment": "Boo is the cutest cartoon character in history.",
+          "rating": 5,
+          "date": "2026-08-29"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Inside Out",
+      "description": "From an adventurous balloon ride above the clouds to a monster-filled metropolis, Academy Award-winning director Pete Docter takes audiences to the most imaginative place of all: inside the mind.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2015-06-17",
+      "rating": 8.9,
+      "category": "Fantasy",
+      "section": "top_rated",
+      "trailerId": "yRUAzGQ3nSY",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Hagar_E",
+          "comment": "Such a creative and emotional story about growing up.",
+          "rating": 5,
+          "date": "2026-07-08"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "The Super Mario Bros. Movie",
+      "description": "While working underground to fix a water main, Brooklyn plumbers—and brothers—Mario and Luigi are transported down a mysterious pipe and wander into a magical new world.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2023-04-05",
+      "rating": 8.2,
+      "category": "Romance",
+      "section": "top_rated",
+      "trailerId": "TnGl01FkMMo",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Habiba_F",
+          "comment": "Princess Peach is awesome and the colors pop off the screen.",
+          "rating": 4,
+          "date": "2026-09-19"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Brave",
+      "description": "Determined to make her own path in life, Princess Merida defies a custom that brings chaos to her kingdom. Granted one wish, Merida must rely on her bravery to undo a beastly curse.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2012-06-21",
+      "rating": 8.1,
+      "category": "Adventure",
+      "section": "popular",
+      "trailerId": "TEHWDA_6e3M",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Salma_99",
+          "comment": "Merida is such a strong and inspiring princess! Love her curly red hair.",
+          "rating": 5,
+          "date": "2026-05-12"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "The Princess and the Frog",
+      "description": "A waitress, desperate to fulfill her dreams as a restaurant owner, is set on a journey to turn a frog prince back into a human being, but she has to face the same problem after she kisses him.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2009-12-08",
+      "rating": 8.4,
+      "category": "Romance",
+      "section": "top_rated",
+      "trailerId": "uQby64T1Q5k",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Nour_H",
+          "comment": "Tiana is the most hardworking Disney princess! Amazing jazz music.",
+          "rating": 5,
+          "date": "2026-06-18"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Big Hero 6",
+      "description": "A special bond develops between plus-sized inflatable robot Baymax, and prodigy Hiro Hamada, who team up with a group of friends to form a band of high-tech heroes.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2014-10-24",
+      "rating": 8.7,
+      "category": "Adventure",
+      "section": "top_rated",
+      "trailerId": "z3biFxZIJOQ",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Mariam_K",
+          "comment": "Baymax is so huggable and sweet! Best superhero cartoon.",
+          "rating": 5,
+          "date": "2026-07-11"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Soul",
+      "description": "Joe Gardner is a middle school teacher with a love for jazz music. After a successful gig at the Half Note Club, he suddenly gets into an accident that separates his soul from his body.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2020-12-25",
+      "rating": 8.8,
+      "category": "Musical",
+      "section": "top_rated",
+      "trailerId": "xOsLIiBStEs",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Lina_M",
+          "comment": "Deep, touching, and visually breathtaking.",
+          "rating": 5,
+          "date": "2026-04-29"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "WALL-E",
+      "description": "In the distant future, a small waste-collecting robot inadvertently embarks on a space journey that will ultimately decide the fate of mankind.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2008-06-22",
+      "rating": 9.0,
+      "category": "Romance",
+      "section": "top_rated",
+      "trailerId": "CZ1CATNbXg0",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Dina_R",
+          "comment": "The cutest love story between two robots ever made.",
+          "rating": 5,
+          "date": "2026-08-02"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Up",
+      "description": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest. At age 78, life seems to have passed him by, until a twist of fate gives him a new lease on life.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2009-05-28",
+      "rating": 8.9,
+      "category": "Adventure",
+      "section": "popular",
+      "trailerId": "ORFWdXl_zJ4",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Hana_T",
+          "comment": "The floating balloon house is iconic! Emotional and fun.",
+          "rating": 5,
+          "date": "2026-03-19"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Despicable Me",
+      "description": "Villainous Gru lives up to his reputation as a despicable, deplorable and downright unlikable guy when he hatches a plan to steal the moon from the sky.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2010-07-08",
+      "rating": 8.2,
+      "category": "Comedy",
+      "section": "popular",
+      "trailerId": "zzCZ1W_CUoI",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Aya_S",
+          "comment": "It's so fluffy I'm gonna die! The Minions are hilarious.",
+          "rating": 5,
+          "date": "2026-06-05"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "How to Train Your Dragon",
+      "description": "As the son of a Viking leader on the cusp of manhood, shy Hiccup Horrendous Haddock III faces a rite of passage: he must kill a dragon to prove his warrior mettle.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2010-03-18",
+      "rating": 8.8,
+      "category": "Fantasy",
+      "section": "trending",
+      "trailerId": "oKiYuIsPxYk",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Farah_A",
+          "comment": "Toothless is the cutest dragon ever! Amazing flying scenes.",
+          "rating": 5,
+          "date": "2026-07-28"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Kung Fu Panda",
+      "description": "When the Valley of Peace is threatened, lazy Po the panda discovers his destiny as the 'chosen one' and trains to become a kung fu hero.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2008-06-04",
+      "rating": 8.3,
+      "category": "Comedy",
+      "section": "trending",
+      "trailerId": "PXi3Mv6KMzY",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Yasmine_S",
+          "comment": "Skadoosh! Super funny and inspiring at the same time.",
+          "rating": 5,
+          "date": "2026-05-22"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Shrek",
+      "description": "It ain't easy bein' green -- especially if you're a likable (albeit smelly) ogre named Shrek. On a mission to retrieve a gorgeous princess from the clutches of a fire-breathing dragon.",
+      "poster": "https://tmdb.org",
+      "releaseDate": "2001-05-18",
+      "rating": 8.5,
+      "category": "Fantasy",
+      "section": "trending",
+      "trailerId": "CwXOrWvPBPk",
+      "isAppropriate": true,
+      "reviews": [
+        {
+          "author": "Reem_A",
+          "comment": "Timeless classic! Donkey makes me laugh every single time.",
+          "rating": 5,
+          "date": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Restricted Horror Test",
+      "description": "Test item with blocked category to verify safety filtration array.",
+      "poster": "",
+      "releaseDate": "2020-01-01",
+      "rating": 2.0,
+      "category": "Restricted",
+      "section": "trending",
+      "trailerId": "",
+      "isAppropriate": false,
+      "reviews": []
+    },
+    {
+      "id": 32,
+      "title": "Adult 18+ Test Entry",
+      "description": "Test item with blocked keyword in title to verify safety filtration array.",
+      "poster": "",
+      "releaseDate": "2021-05-05",
+      "rating": 1.5,
+      "category": "Horror",
+      "section": "popular",
+      "trailerId": "",
+      "isAppropriate": false,
+      "reviews": []
+    },
+    {
+      "id": 33,
+      "title": "Broken Poster Test",
+      "description": "Test item with missing poster URL to ensure no empty cards are rendered.",
+      "poster": "",
+      "releaseDate": "2022-09-09",
+      "rating": 3.0,
+      "category": "Comedy",
+      "section": "top_rated",
+      "trailerId": "",
+      "isAppropriate": false,
+      "reviews": []
+    }
+  ]
+}
